@@ -7,3 +7,4 @@ This folder contains Data Structures and Algorithms (`DSA`) coursework, practice
 | # | Session Title | Directory | Status |
 |---|---|---|---|
 | **01** | **What is DSA & Why It Matters** | [📂 Session 01](./Session-01/) | ✅ Completed |
+| **02** | **Time & Space Complexity – Basics** | [📂 Session 02](./Session-02/) | ✅ Completed |
