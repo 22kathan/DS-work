@@ -9,3 +9,4 @@ This folder contains Data Structures and Algorithms (`DSA`) coursework, practice
 | **01** | **What is DSA & Why It Matters** | [📂 Session 01](./Session-01/) | ✅ Completed |
 | **02** | **Time & Space Complexity – Basics** | [📂 Session 02](./Session-02/) | ✅ Completed |
 | **03** | **Understanding Python Data Structures Internally** | [📂 Session 03](./Session-03/) | ✅ Completed |
+| **04** | **Lists – Fundamentals** | [📂 Session 04](./Session-04/) | ✅ Completed |
