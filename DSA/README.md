@@ -32,3 +32,4 @@ This folder contains Data Structures and Algorithms (`DSA`) coursework, practice
 | **24** | **BFS & DFS** | [📂 Session 24](./Session-24/) | ✅ Completed |
 | **25** | **Prefix Sum Pattern** | [📂 Session 25](./Session-25/) | ✅ Completed |
 | **26** | **Greedy Approach (Intro Level)** | [📂 Session 26](./Session-26/) | ✅ Completed |
+| **27** | **Mini Problem Solving Session** | [📂 Session 27](./Session-27/) | ✅ Completed |
