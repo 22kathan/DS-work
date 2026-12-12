@@ -34,3 +34,5 @@ This folder contains Data Structures and Algorithms (`DSA`) coursework, practice
 | **26** | **Greedy Approach (Intro Level)** | [📂 Session 26](./Session-26/) | ✅ Completed |
 | **27** | **Mini Problem Solving Session** | [📂 Session 27](./Session-27/) | ✅ Completed |
 | **28** | **Mock Coding Session** | [📂 Session 28](./Session-28/) | ✅ Completed |
+| **29** | **DSA Mini Project** | [📂 Session 29](./Session-29/) | ✅ Completed |
+| **30** | **Review + Industry Interview Preparation** | [📂 Session 30](./Session-30/) | ✅ Completed |
