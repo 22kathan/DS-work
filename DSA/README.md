@@ -18,3 +18,4 @@ This folder contains Data Structures and Algorithms (`DSA`) coursework, practice
 | **10** | **Dictionary Fundamentals** | [📂 Session 10](./Session-10/) | ✅ Completed |
 | **11** | **Set & Membership Optimization** | [📂 Session 11](./Session-11/) | ✅ Completed |
 | **12** | **Linear & Binary Search** | [📂 Session 12](./Session-12/) | ✅ Completed |
+| **13** | **Basic Sorting – Bubble & Selection** | [📂 Session 13](./Session-13/) | ✅ Completed |
