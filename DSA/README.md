@@ -26,3 +26,4 @@ This folder contains Data Structures and Algorithms (`DSA`) coursework, practice
 | **18** | **Recursion Problem Practice** | [📂 Session 18](./Session-18/) | ✅ Completed |
 | **19** | **Linked List Introduction** | [📂 Session 19](./Session-19/) | ✅ Completed |
 | **20** | **Linked List Operations** | [📂 Session 20](./Session-20/) | ✅ Completed |
+| **21** | **Tree Fundamentals** | [📂 Session 21](./Session-21/) | ✅ Completed |
