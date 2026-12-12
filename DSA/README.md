@@ -1,3 +1,9 @@
 # DSA (Data Structures & Algorithms)
 
 This folder contains Data Structures and Algorithms (`DSA`) coursework, practice problems, and notes.
+
+## Sessions
+
+| # | Session Title | Directory | Status |
+|---|---|---|---|
+| **01** | **What is DSA & Why It Matters** | [📂 Session 01](./Session-01/) | ✅ Completed |
