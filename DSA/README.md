@@ -17,3 +17,4 @@ This folder contains Data Structures and Algorithms (`DSA`) coursework, practice
 | **09** | **String Problem Solving** | [📂 Session 09](./Session-09/) | ✅ Completed |
 | **10** | **Dictionary Fundamentals** | [📂 Session 10](./Session-10/) | ✅ Completed |
 | **11** | **Set & Membership Optimization** | [📂 Session 11](./Session-11/) | ✅ Completed |
+| **12** | **Linear & Binary Search** | [📂 Session 12](./Session-12/) | ✅ Completed |
