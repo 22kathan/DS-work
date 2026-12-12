@@ -11,3 +11,4 @@ This folder contains Data Structures and Algorithms (`DSA`) coursework, practice
 | **03** | **Understanding Python Data Structures Internally** | [📂 Session 03](./Session-03/) | ✅ Completed |
 | **04** | **Lists – Fundamentals** | [📂 Session 04](./Session-04/) | ✅ Completed |
 | **05** | **List Patterns – Common Problems** | [📂 Session 05](./Session-05/) | ✅ Completed |
+| **06** | **Two Pointer Technique** | [📂 Session 06](./Session-06/) | ✅ Completed |
