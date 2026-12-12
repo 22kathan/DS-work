@@ -21,3 +21,4 @@ This folder contains Data Structures and Algorithms (`DSA`) coursework, practice
 | **13** | **Basic Sorting – Bubble & Selection** | [📂 Session 13](./Session-13/) | ✅ Completed |
 | **14** | **Insertion Sort & Built-in Sort** | [📂 Session 14](./Session-14/) | ✅ Completed |
 | **15** | **Stack – Concept & Implementation** | [📂 Session 15](./Session-15/) | ✅ Completed |
+| **16** | **Queue – Concept & deque** | [📂 Session 16](./Session-16/) | ✅ Completed |
