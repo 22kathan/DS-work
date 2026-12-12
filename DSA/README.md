@@ -15,3 +15,4 @@ This folder contains Data Structures and Algorithms (`DSA`) coursework, practice
 | **07** | **Sliding Window Technique** | [📂 Session 07](./Session-07/) | ✅ Completed |
 | **08** | **String Basics & Manipulation** | [📂 Session 08](./Session-08/) | ✅ Completed |
 | **09** | **String Problem Solving** | [📂 Session 09](./Session-09/) | ✅ Completed |
+| **10** | **Dictionary Fundamentals** | [📂 Session 10](./Session-10/) | ✅ Completed |
