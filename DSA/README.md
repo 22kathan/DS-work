@@ -24,3 +24,4 @@ This folder contains Data Structures and Algorithms (`DSA`) coursework, practice
 | **16** | **Queue – Concept & deque** | [📂 Session 16](./Session-16/) | ✅ Completed |
 | **17** | **Recursion Basics** | [📂 Session 17](./Session-17/) | ✅ Completed |
 | **18** | **Recursion Problem Practice** | [📂 Session 18](./Session-18/) | ✅ Completed |
+| **19** | **Linked List Introduction** | [📂 Session 19](./Session-19/) | ✅ Completed |
